@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "PowerBI_Report"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7932f69a-2abf-467d-b310-f2b8c005c96f"
+  }
+}
